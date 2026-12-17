@@ -2,7 +2,7 @@
 
 Open-source community guides to cheap, traditional, non-touristy places to eat in Portugal (and just across the border).
 
-- **Live guide**: [tascasguide.github.io](https://tascasguide.github.io/) — **Tascas do Norte** (offline-capable PWA with map, curated routes, and motorcycle ride lunch planner).
+- **Live guide**: [tascasguide.github.io](https://tascasguide.github.io/) — **Tascas Guide** (offline-capable PWA with map, curated routes, and motorcycle ride lunch planner).
 - **Main repository**: [TascasGuide/tascasguide.github.io](https://github.com/TascasGuide/tascasguide.github.io)
 
 ## How to contribute
